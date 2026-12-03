@@ -1,5 +1,16 @@
 # Changelog
 
+## 19.0.1
+###### Release Date: 03-12-2026
+
+### 🐛 Bug Fixes
+* Fixed a crash on Messenger Home when an app card refreshed while it had focus
+* Fixed a voice note keeping the microphone in split screen after the user switched to the other app; the recording now stops and is transcribed
+* Fixed open conversations no longer receiving realtime updates after the connection dropped and reconnected in a long-running session
+
+### 👉 Note
+* The next release of the Android SDK is expected to be built with Kotlin 2.3 and will require apps to use a minimum Kotlin version of `2.0` due to binary compatibility. Check your app's Kotlin version before upgrading to it
+
 ## 19.0.0
 ###### Release Date: 26-11-2026
 
