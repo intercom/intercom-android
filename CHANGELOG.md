@@ -1,5 +1,22 @@
 # Changelog
 
+## 19.1.0
+###### Release Date: 11-12-2026
+
+### ✨ New Features
+* Added `Intercom.setMessengerStyleId()` to choose which Messenger style to show. By default, the Messenger shows the style whose App ID matches your app's package name. You can use this method to choose a different style, for example when one app serves several brands.
+
+### 🐛 Bug Fixes
+* Fixed AI agent names with more than one word being shortened to their first word in the conversation stream
+* Taking a photo or video from the composer now explicitly grants the camera app access to the output file, ahead of Android removing the implicit grant
+
+### 🚀 Enhancements
+* The SDK now compiles against and targets Android 17 (API 37). Apps can keep compiling against API 36
+* Narrowed the consumer R8 keep rule for the Unity bridge, so R8 can optimize more of it in your app
+
+### 👉 Dependency updates
+* The SDK is now built with Kotlin 2.3.10. It still publishes Kotlin 2.0 metadata and depends on `kotlin-stdlib` 2.0.21, so apps on Kotlin 2.0 or later can use it unchanged
+
 ## 19.0.1
 ###### Release Date: 03-12-2026
 
