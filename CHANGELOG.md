@@ -1,5 +1,21 @@
 # Changelog
 
+## 19.1.1
+###### Release Date: 18-12-2026
+
+### 🐛 Bug Fixes
+* Fixed teammate avatars and logos in conversation push notifications appearing zoomed in, with their edges cut off, on Android 11 and later
+* Fixed Help Center subcollections being ignored when several collection IDs are passed
+* Fixed the Help Center list header counting the "Browse all help topics" row as a collection
+* Fixed the SDK failing on every launch when one of its preferences files was corrupted. The file is now reset
+* Fixed swipes that start on images, links or attachments not dismissing a full-message chat
+
+### 🚀 Enhancements
+* Full-message chats now have a close button
+
+### 👉 Note
+* `io.intercom.android.sdk.utilities.commons.HtmlCompat` is deprecated. Use `androidx.core.text.HtmlCompat` instead
+
 ## 19.1.0
 ###### Release Date: 11-12-2026
 
